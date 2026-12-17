@@ -164,6 +164,7 @@
 | [1 Envira](https://enviragallery.com/guide-to-gradient-maps-in-photoshop/) | Tutorial on creating gradient maps in Photoshop. |
 | [3 Gradients / 3 Shapes – Bolderaja](https://bolderaja1.com/products/gradient-color-grainy-textures-2/) | Premium gradient color grainy texture packs for design projects |
 | [AI Textured](https://aitextured.com/textures/) | Free AI seamless patterns |
+| [DesignSttock](https://designsttock.com) | Free wallpapers, icons, backgrounds and stock designs for commercial use with no attribution required. |
 | [Milsks](https://miksks.com/collections/textures) | Texture and overlay shop with premium background resources |
 | [Motion Elements](https://www.motionelements.com/search/image?s=texture&sort=match) | Stock marketplace for texture and background graphics |
 | [Neat](https://neat.firecms.co/) | Free open-source animated 3D gradient generator for website backgrounds (WebGL) |
@@ -180,6 +181,3 @@
 | [Subtle Patterns](https://www.toptal.com/designers/subtlepatterns) | A collection of subtle background patterns for web projects. |
 | [SVG Backgrounds](https://www.svgbackgrounds.com) | A collection of customizable SVG-based backgrounds. |
 | [Tartan Maker](https://www.tartanmaker.com) | Create tartan patterns online. |
-
-
-| [DesignSttock](https://designsttock.com) | Free wallpapers, icons, backgrounds and stock designs for commercial use with no attribution required |
